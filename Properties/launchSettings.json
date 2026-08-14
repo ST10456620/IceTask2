@@ -1,0 +1,15 @@
+{
+  "profiles": {
+    "CloudIceTask2": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7154"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker",
+      "launchUrl": "{Scheme}://{ServiceHost}:{ServicePort}",
+      "containerRunArguments": "--init",
+      "httpPort": 32911,
+      "useSSL": false
+    }
+  }
+}
